@@ -4,10 +4,14 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "agent-memory-manager"
-version = "0.1.0"
+version = "0.2.0"
 description = "Provider-neutral scoped, recoverable agent memory"
 requires-python = ">=3.10"
 dependencies = []
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["agent_memory*"]
+
+[tool.setuptools.package-dir]
+"" = "src"
