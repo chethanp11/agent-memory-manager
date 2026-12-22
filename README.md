@@ -2,7 +2,7 @@
 
 **Give an AI agent a working memory without sending its entire history to the model on every step.**
 
-## The problem
+## The problem 
 
 Imagine a reporting assistant asked to investigate an increase in returns. It looks up five sources, executes several queries, checks the calculation and prepares an answer. Each step creates more context. Without structured memory, the agent may forget a prior result, mix results from different requests, repeat work, or accumulate an ever-growing prompt.
 
