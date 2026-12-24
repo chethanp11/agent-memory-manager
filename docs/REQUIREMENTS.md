@@ -12,11 +12,11 @@ We want a bounded, isolated working area for each task, with reliable recall and
 
 | Example | Memory type | Lifetime |
 |---|---|---|
-| "Fetched January results" | Event | Temporary |
+| "Fetched January claims" | Event | Temporary |
 | "Compare current and prior month first" | Procedure / checkpoint | Temporary |
 | Exact query output with source reference | Evidence | Temporary unless approved |
-| "Revenue excludes returns" | Fact | Durable only after approval |
-| "Use monthly aggregates in the report" | Preference | Durable only after approval |
+| "Count each new claim once, even if it reopens." | Fact | Durable only after approval |
+| "Text me about card updates" | Preference | Durable only after approval |
 
 The application selects the memory contents, classification and source. The library doesn't automatically decide what is true or worth retaining.
 

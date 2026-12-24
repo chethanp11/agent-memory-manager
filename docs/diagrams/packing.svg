@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 391" width="900" height="391" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">Which evidence fits in the prompt?</title>
+<desc id="desc">The 512-byte budget admits the ETA and preference. The instruction is omitted and can be fetched separately.</desc>
+<defs>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#6d84a2"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="898" height="389" rx="19" fill="#f6f9ff" stroke="#cbd9eb"/>
+<text x="32" y="48" fill="#112846" font-size="28" font-weight="700" text-anchor="start">Which evidence fits in the prompt?</text>
+<text x="32" y="82" fill="#48617a" font-size="19" font-weight="400" text-anchor="start">Query “card”   /   512-byte limit   /   whole records in rank order</text>
+<rect x="32" y="120" width="241" height="60" rx="5" fill="#2354c7" stroke="none"/>
+<text x="152.5" y="157" fill="white" font-size="19" font-weight="700" text-anchor="middle">ETA · 241 B</text>
+<rect x="276" y="120" width="271" height="60" rx="5" fill="#067564" stroke="none"/>
+<text x="411.5" y="157" fill="white" font-size="19" font-weight="700" text-anchor="middle">Preference · +271 B</text>
+<rect x="550" y="120" width="277" height="60" rx="5" fill="#a44219" stroke="none"/>
+<text x="688.5" y="157" fill="white" font-size="19" font-weight="700" text-anchor="middle">Instruction · +277 B</text>
+<path d="M547 100v100" stroke="#112846" stroke-width="3" stroke-dasharray="5 3"/>
+<text x="540" y="221" fill="#112846" font-size="17" font-weight="700" text-anchor="end">512 B limit</text>
+<rect x="32" y="249" width="414" height="112" rx="12" fill="white" stroke="#cbd9eb"/>
+<rect x="458" y="249" width="408" height="112" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="53" y="283" fill="#067564" font-size="22" font-weight="700" text-anchor="start">Included · 512 bytes</text>
+<text x="53" y="315" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">Two records fit with their sources,</text>
+<text x="53" y="340" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">record IDs and versions.</text>
+<text x="478" y="283" fill="#a44219" font-size="22" font-weight="700" text-anchor="start">Omitted · one reference</text>
+<text x="478" y="315" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">All three need 789 bytes. Look up the</text>
+<text x="478" y="340" fill="#48617a" font-size="18" font-weight="400" text-anchor="start">instruction before confirming pickup.</text>
+</svg>

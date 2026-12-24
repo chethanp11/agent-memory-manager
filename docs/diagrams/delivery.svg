@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 409" width="900" height="409" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">One replacement card, three different lifetimes</title>
+<desc id="desc">The card service keeps the pickup request. Temporary arrival times expire. Only the approved notification preference carries into a new task.</desc>
+<defs>
+<marker id="tip" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+<path d="M0 0L10 5L0 10Z" fill="#6d84a2"/>
+</marker>
+</defs>
+<rect x="1" y="1" width="898" height="407" rx="19" fill="#f6f9ff" stroke="#cbd9eb"/>
+<text x="32" y="48" fill="#112846" font-size="28" font-weight="700" text-anchor="start">One replacement card, three different lifetimes</text>
+<text x="36" y="90" fill="#2354c7" font-size="15" font-weight="700" text-anchor="start">MONDAY   /   SESSION</text>
+<text x="596" y="90" fill="#067564" font-size="15" font-weight="700" text-anchor="start">THURSDAY   /   NEW SESSION</text>
+<rect x="32" y="106" width="242" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="48" y="138" fill="#2354c7" font-size="20" font-weight="700" text-anchor="start">Branch pickup</text>
+<text x="48" y="164" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Only for card C42</text>
+<rect x="308" y="106" width="239" height="79" rx="12" fill="#e9f0ff" stroke="none"/>
+<text x="324" y="138" fill="#2354c7" font-size="20" font-weight="700" text-anchor="start">Card service</text>
+<text x="324" y="164" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Confirmed collection</text>
+<rect x="583" y="106" width="285" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="599" y="138" fill="#2354c7" font-size="20" font-weight="700" text-anchor="start">Read request C42</text>
+<text x="599" y="164" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">No new default</text>
+<path d="M275 145h29" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M548 145h31" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="32" y="206" width="242" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="48" y="238" fill="#a44219" font-size="20" font-weight="700" text-anchor="start">Card due at 9 am</text>
+<text x="48" y="264" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">ETA checkpoint, v2</text>
+<rect x="308" y="206" width="239" height="79" rx="12" fill="#fff0e6" stroke="none"/>
+<text x="324" y="238" fill="#a44219" font-size="20" font-weight="700" text-anchor="start">Session ends</text>
+<text x="324" y="264" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Clear v1 and v2</text>
+<rect x="583" y="206" width="285" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="599" y="238" fill="#a44219" font-size="20" font-weight="700" text-anchor="start">No old ETA</text>
+<text x="599" y="264" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Check dispatch again</text>
+<path d="M275 245h29" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M548 245h31" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<rect x="32" y="306" width="242" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="48" y="338" fill="#067564" font-size="20" font-weight="700" text-anchor="start">Text for card updates</text>
+<text x="48" y="364" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Explicit customer opt-in</text>
+<rect x="308" y="306" width="239" height="79" rx="12" fill="#ddf6ee" stroke="none"/>
+<text x="324" y="338" fill="#067564" font-size="20" font-weight="700" text-anchor="start">Approved copy</text>
+<text x="324" y="364" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Keep for 30 days</text>
+<rect x="583" y="306" width="285" height="79" rx="12" fill="white" stroke="#cbd9eb"/>
+<text x="599" y="338" fill="#067564" font-size="20" font-weight="700" text-anchor="start">Text preference</text>
+<text x="599" y="364" fill="#48617a" font-size="17" font-weight="400" text-anchor="start">Same owner and agent</text>
+<path d="M275 345h29" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+<path d="M548 345h31" stroke="#6d84a2" stroke-width="2.5" fill="none" marker-end="url(#tip)"/>
+</svg>
